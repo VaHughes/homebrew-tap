@@ -1,25 +1,25 @@
 class Carrel < Formula
   desc "A quiet place to read your markdown."
   homepage "https://github.com/VaHughes/carrel"
-  version "2026.11.24"
+  version "2026.12.9"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/VaHughes/carrel/releases/download/v2026.11.24/carrel-aarch64-apple-darwin.tar.xz"
-      sha256 "afe6c65fdbc9a98e0b75d785ede0bd2ab0f6bc2a329aea989e0a6615e5883991"
+      url "https://github.com/VaHughes/carrel/releases/download/v2026.12.9/carrel-aarch64-apple-darwin.tar.xz"
+      sha256 "671acf89a6bc393c875c43d56e5c7c1a85c40bf7b4131df82e9ed70dd0b583c2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/VaHughes/carrel/releases/download/v2026.11.24/carrel-x86_64-apple-darwin.tar.xz"
-      sha256 "377a3e4b5d6b3ee7b9bd9282d7a38bf0da8844a5a426fb10c368ff99c39041a1"
+      url "https://github.com/VaHughes/carrel/releases/download/v2026.12.9/carrel-x86_64-apple-darwin.tar.xz"
+      sha256 "d3323635bc2946ea9b39549bb2d29c4b370595621cd34c77301dfac8004455e8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/VaHughes/carrel/releases/download/v2026.11.24/carrel-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "191fbeaedb8dab0ac6b2c8c927c19ca0bf0bd07f1ece31041e88821eb048e60a"
+      url "https://github.com/VaHughes/carrel/releases/download/v2026.12.9/carrel-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "448d4c8a339769b647040a36d60370d44e777f85727f4d33bc33b24005abeae5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/VaHughes/carrel/releases/download/v2026.11.24/carrel-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "293a353a670e191ed9a5e869f9e2745c52513b9afd27e0dc72709553bc833064"
+      url "https://github.com/VaHughes/carrel/releases/download/v2026.12.9/carrel-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d0264d95931bef5d3b16074aa3b175d4c90e3f283a4800bbc59126ea1a0e0f5d"
     end
   end
   license all_of: [{ any_of: ["MIT", "Apache-2.0"] }, "MIT", "BSD-3-Clause", "FSFAP-no-warranty-disclaimer", "Knuth-CTAN"]
