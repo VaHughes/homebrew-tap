@@ -1,28 +1,28 @@
 class Carrel < Formula
   desc "A quiet place to read your markdown."
   homepage "https://github.com/VaHughes/carrel"
-  version "2026.12.26"
+  version "2027.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/VaHughes/carrel/releases/download/v2026.12.26/carrel-aarch64-apple-darwin.tar.xz"
-      sha256 "2188eb68a53d7ba4561c18c8fb65e5fe4da9c11c852d56940f02e0876239c092"
+      url "https://github.com/VaHughes/carrel/releases/download/v2027.1.1/carrel-aarch64-apple-darwin.tar.xz"
+      sha256 "f59893ef86db869bc96d853ee185cd28ae6cf5e6b1a2d4cd5ad727e179920c52"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/VaHughes/carrel/releases/download/v2026.12.26/carrel-x86_64-apple-darwin.tar.xz"
-      sha256 "3e04c54e926d33efc04bad8f572c383d6a9bf23271827d2a1cb1352eac410be2"
+      url "https://github.com/VaHughes/carrel/releases/download/v2027.1.1/carrel-x86_64-apple-darwin.tar.xz"
+      sha256 "92b7cd4fb4b6567bf420ca9e38d7ba415e919454ff53a704168452f6f5c01572"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/VaHughes/carrel/releases/download/v2026.12.26/carrel-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e9128abbab5407a6bddb37841da62b243a02443a88755cdb752bb56b33033b0a"
+      url "https://github.com/VaHughes/carrel/releases/download/v2027.1.1/carrel-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "86b8a7fcbb836ce5d7eea94671f3876c1bcd8abe29a81ad42add52c1866807e7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/VaHughes/carrel/releases/download/v2026.12.26/carrel-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "024dcf0ddf58b576f5263d1a484f19c8c63fd0e046589837258df2d570e33e95"
+      url "https://github.com/VaHughes/carrel/releases/download/v2027.1.1/carrel-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c3cc5e4a71d1405e66d8700f5888930338fd195b0acf37b8c926d04c978d73b4"
     end
   end
-  license all_of: [{ any_of: ["MIT", "Apache-2.0"] }, "MIT", "BSD-3-Clause", "FSFAP-no-warranty-disclaimer", "Knuth-CTAN"]
+  license all_of: [{ any_of: ["MIT", "Apache-2.0"] }, "MIT", "Apache-2.0", "BSD-3-Clause", "Unicode-3.0", "Unicode-DFS-2016", "FSFAP-no-warranty-disclaimer", "Knuth-CTAN"]
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin": {},
